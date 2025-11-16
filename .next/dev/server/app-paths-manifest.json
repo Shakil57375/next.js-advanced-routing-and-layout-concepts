@@ -1,0 +1,7 @@
+{
+  "/(marketing)/pricing/page": "app/(marketing)/pricing/page.js",
+  "/docs/page": "app/docs/page.js",
+  "/learn/intermediate/page": "app/learn/intermediate/page.js",
+  "/learn/page": "app/learn/page.js",
+  "/page": "app/page.js"
+}
