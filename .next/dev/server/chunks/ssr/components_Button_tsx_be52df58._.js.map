@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Betopia/Downloads/code%20%289%29/components/Button.tsx"],"sourcesContent":["'use client';\r\nimport { useRouter } from 'next/navigation';\r\nimport React from 'react';\r\n\r\nconst Button = ({ text, className }: { text: string; className?: string }) => {\r\n  const router = useRouter();\r\n\r\n  const handleClick = () => {\r\n    // Handle button click event\r\n    router.push('/');\r\n  };\r\n\r\n  return (\r\n    <div>\r\n      <button onClick={handleClick} className={className}>\r\n        {text}\r\n      </button>\r\n    </div>\r\n  );\r\n};\r\n\r\nexport default Button;\r\n"],"names":[],"mappings":";;;;;AACA;AADA;;;AAIA,MAAM,SAAS,CAAC,EAAE,IAAI,EAAE,SAAS,EAAwC;IACvE,MAAM,SAAS,IAAA,+IAAS;IAExB,MAAM,cAAc;QAClB,4BAA4B;QAC5B,OAAO,IAAI,CAAC;IACd;IAEA,qBACE,8OAAC;kBACC,cAAA,8OAAC;YAAO,SAAS;YAAa,WAAW;sBACtC;;;;;;;;;;;AAIT;uCAEe"}}]
+}

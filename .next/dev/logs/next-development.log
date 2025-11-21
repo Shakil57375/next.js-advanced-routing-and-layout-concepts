@@ -1,14 +1,242 @@
-[00:00:00.927] Server  LOG      ✓ Ready in 627ms
-[00:00:05.083] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
-[00:00:05.104] Server  LOG      ○ Compiling /learn/intermediate ...
-[00:00:06.477] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:00:06.477] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:00:06.477] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763303803770}
-[00:00:15.811] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/docs color: rgb(120, 120, 120) color: inherit {"dp":"/docs","o":"http://localhost:3000/docs","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763303813098}
-[00:00:16.690] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/learn color: rgb(120, 120, 120) color: inherit {"dp":"/learn","o":"http://localhost:3000/learn","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763303813929}
-[00:02:25.489] Server  LOG      ✓ Compiled in 132ms
-[00:02:25.663] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
-[00:02:26.865] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+[00:00:01.702] Server  LOG      ✓ Ready in 1142ms
+[00:00:21.103] Server  LOG      ○ Compiling / ...
+[00:00:27.158] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[00:00:28.631] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:28.631] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:28.631] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763545499359}
+[00:01:11.057] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/api-explorer color: rgb(120, 120, 120) color: inherit {"dp":"/api-explorer","o":"http://localhost:3000/api-explorer","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763545541784}
+[00:08:57.449] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/api-explorer/users color: rgb(120, 120, 120) color: inherit {"dp":"/api-explorer/users","o":"http://localhost:3000/api-explorer/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763546008169}
+[00:09:02.712] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/api-explorer/posts color: rgb(120, 120, 120) color: inherit {"dp":"/api-explorer/posts","o":"http://localhost:3000/api-explorer/posts","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763546013428}
+[00:09:04.570] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/api-explorer/comments color: rgb(120, 120, 120) color: inherit {"dp":"/api-explorer/comments","o":"http://localhost:3000/api-explorer/comments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763546015287}
+[00:09:07.591] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/api-explorer color: rgb(120, 120, 120) color: inherit {"dp":"/api-explorer","o":"http://localhost:3000/api-explorer","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763546018319}
+[00:09:08.866] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/api-explorer/quickstart color: rgb(120, 120, 120) color: inherit {"dp":"/api-explorer/quickstart","o":"http://localhost:3000/api-explorer/quickstart","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763546019589}
+[04:26:50.630] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[04:26:50.630] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[04:26:50.630] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763561480352}
+[04:26:58.976] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[04:26:58.976] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/features","route":"/features"}
+[04:26:58.976] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/features color: rgb(120, 120, 120) color: inherit {"dp":"/features","o":"http://localhost:3000/features","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763561489700}
+[04:27:06.259] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/pricing color: rgb(120, 120, 120) color: inherit {"dp":"/pricing","o":"http://localhost:3000/pricing","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763561496986}
+[04:27:12.379] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/docs color: rgb(120, 120, 120) color: inherit {"dp":"/docs","o":"http://localhost:3000/docs","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763561503070}
+[04:27:27.643] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763561518368}
+[04:27:29.235] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/learn color: rgb(120, 120, 120) color: inherit {"dp":"/learn","o":"http://localhost:3000/learn","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763561519923}
+[19:08:25.294] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[19:08:25.294] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/learn","route":"/learn"}
+[19:08:25.294] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/learn color: rgb(120, 120, 120) color: inherit {"dp":"/learn","o":"http://localhost:3000/learn","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763614376023}
+[23:22:10.666] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[23:22:10.666] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/learn","route":"/learn"}
+[23:22:10.666] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/learn color: rgb(120, 120, 120) color: inherit {"dp":"/learn","o":"http://localhost:3000/learn","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763629620433}
+[23:27:31.947] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[23:27:31.947] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[23:27:31.947] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763629941718}
+[23:27:38.766] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://localhost:3000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763629948537}
+[23:27:41.617] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763629951388}
+[43:35:54.149] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[43:35:54.150] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/users","route":"/admin/users"}
+[43:35:54.150] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763702443923}
+[44:44:51.728] Server  LOG      ✓ Compiled in 764ms
+[44:44:52.478] Server  LOG      ✓ Compiled in 179ms
+[44:44:58.147] Server  LOG      ✓ Compiled in 321ms
+[44:44:58.464] Browser ERROR   ./app/admin/layout.tsx:48:21
+Parsing ecmascript source code failed
+  46 |           >
+  47 |             Settings
+> 48 |           </Link> */}
+     |                     ^
+  49 |         </nav>
+  50 |       </header>
+  51 |
+
+Expected '</', got '}'
+
+Import traces:
+  Client Component Browser:
+    ./app/admin/layout.tsx [Client Component Browser]
+    ./app/admin/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/admin/layout.tsx [Client Component SSR]
+    ./app/admin/layout.tsx [Server Component]
+[44:45:06.465] Browser ERROR   ./app/admin/layout.tsx:48:21
+Parsing ecmascript source code failed
+  46 |           >
+  47 |             Settings
+> 48 |           </Link> */}
+     |                     ^
+  49 |         </nav>
+  50 |       </header>
+  51 |
+
+Expected '</', got '}'
+
+Import traces:
+  Client Component Browser:
+    ./app/admin/layout.tsx [Client Component Browser]
+    ./app/admin/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/admin/layout.tsx [Client Component SSR]
+    ./app/admin/layout.tsx [Server Component]
+[44:45:09.199] Server  LOG      ✓ Compiled in 70ms
+[44:45:09.872] Browser ERROR   uncaughtError: ReferenceError: CustomLink is not defined
+[44:46:08.006] Server  LOG      ✓ Compiled in 375ms
+[44:46:08.063] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[44:46:08.849] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[44:46:08.884] Browser ERROR   uncaughtError: ReferenceError: Link is not defined
+[44:46:08.884] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763706658045}
+[44:46:11.468] Browser ERROR   uncaughtError: ReferenceError: Link is not defined
+[44:46:15.001] Server  LOG      ✓ Compiled in 211ms
+[44:46:15.004] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[44:46:15.811] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[44:46:17.546] Browser ERROR   uncaughtError: ReferenceError: Link is not defined
+[44:46:18.464] Browser ERROR   ./app/admin/layout.tsx:50:15
+Parsing ecmascript source code failed
+  48 |             Settings
+  49 |           </Link> */}
+> 50 |         </nav>
+     |               ^
+> 51 |       </header>
+     | ^^^^^^^
+  52 |
+  53 |       <main className="flex-1 overflow-auto">
+  54 |         {children}
+
+Expected '</', got 'jsx text (
+      )'
+
+Import traces:
+  Client Component Browser:
+    ./app/admin/layout.tsx [Client Component Browser]
+    ./app/admin/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/admin/layout.tsx [Client Component SSR]
+    ./app/admin/layout.tsx [Server Component]
+[44:46:18.820] Server  LOG      ✓ Compiled in 196ms
+[44:46:19.476] Browser ERROR   ./app/admin/layout.tsx:32:11
+Parsing ecmascript source code failed
+  30 |         <nav className="border-t border-border/50 px-8 flex gap-0">
+  31 |         <CustomLink href="/admin"><
+> 32 |           {/* <Link
+     |           ^
+  33 |             href="/admin"
+  34 |             className="px-4 py-3 text-sm font-medium border-b-2 border-purple-500 hover:border-border/50 transition"
+  35 |           >
+
+Expected '</', got '{'
+
+Import traces:
+  Client Component Browser:
+    ./app/admin/layout.tsx [Client Component Browser]
+    ./app/admin/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/admin/layout.tsx [Client Component SSR]
+    ./app/admin/layout.tsx [Server Component]
+[44:46:22.783] Server  LOG      ✓ Compiled in 84ms
+[44:46:23.473] Browser ERROR   ./app/admin/layout.tsx:50:15
+Parsing ecmascript source code failed
+  48 |             Settings
+  49 |           </Link> */}
+> 50 |         </nav>
+     |               ^
+> 51 |       </header>
+     | ^^^^^^^
+  52 |
+  53 |       <main className="flex-1 overflow-auto">
+  54 |         {children}
+
+Expected '</', got 'jsx text (
+      )'
+
+Import traces:
+  Client Component Browser:
+    ./app/admin/layout.tsx [Client Component Browser]
+    ./app/admin/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/admin/layout.tsx [Client Component SSR]
+    ./app/admin/layout.tsx [Server Component]
+[44:46:32.468] Browser ERROR   ./app/admin/layout.tsx:50:15
+Parsing ecmascript source code failed
+  48 |             Settings
+  49 |           </Link> */}
+> 50 |         </nav>
+     |               ^
+> 51 |       </header>
+     | ^^^^^^^
+  52 |
+  53 |       <main className="flex-1 overflow-auto">
+  54 |         {children}
+
+Expected '</', got 'jsx text (
+      )'
+
+Import traces:
+  Client Component Browser:
+    ./app/admin/layout.tsx [Client Component Browser]
+    ./app/admin/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/admin/layout.tsx [Client Component SSR]
+    ./app/admin/layout.tsx [Server Component]
+[44:46:33.464] Browser ERROR   ./app/admin/layout.tsx:50:15
+Parsing ecmascript source code failed
+  48 |             Settings
+  49 |           </Link> */}
+> 50 |         </nav>
+     |               ^
+> 51 |       </header>
+     | ^^^^^^^
+  52 |
+  53 |       <main className="flex-1 overflow-auto">
+  54 |         {children}
+
+Expected '</', got 'jsx text (
+      )'
+
+Import traces:
+  Client Component Browser:
+    ./app/admin/layout.tsx [Client Component Browser]
+    ./app/admin/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/admin/layout.tsx [Client Component SSR]
+    ./app/admin/layout.tsx [Server Component]
+[44:46:42.133] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[44:46:42.145] Server  LOG      ✓ Compiled in 136ms
+[44:46:42.542] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[44:46:43.476] Browser ERROR   uncaughtError: ReferenceError: Link is not defined
+[44:46:48.697] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[44:46:48.713] Server  LOG      ✓ Compiled in 75ms
+[44:46:48.906] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[44:46:49.481] Browser ERROR   uncaughtError: ReferenceError: Link is not defined
+[44:47:02.961] Browser ERROR   uncaughtError: ReferenceError: Link is not defined
+[44:47:07.175] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[44:47:07.505] Browser ERROR   uncaughtError: ReferenceError: Link is not defined
+[44:47:16.781] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[44:47:17.002] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[44:47:17.021] Server  LOG      ✓ Compiled in 175ms
+[44:47:17.650] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[44:47:17.650] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin","route":"/admin"}
+[44:47:17.650] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://localhost:3000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763706727415}
+[44:50:39.568] Server  LOG      ✓ Compiled in 232ms
+[44:50:44.955] Server  LOG      ✓ Compiled in 87ms
+[44:50:50.977] Server  LOG      ✓ Compiled in 90ms
+[44:50:52.634] Server  LOG      ✓ Compiled in 81ms
+[44:50:55.636] Server  LOG      ✓ Compiled in 84ms
+[44:51:04.856] Server  LOG      ✓ Compiled in 72ms
+[44:51:06.453] Server  LOG      ✓ Compiled in 68ms
+[44:51:10.951] Server  LOG      ✓ Compiled in 86ms
+[44:52:41.038] Server  LOG      ✓ Compiled in 559ms
+[44:52:41.473] Browser ERROR   uncaughtError: ReferenceError: pathnae is not defined
+[44:52:42.211] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[44:52:42.227] Server  LOG      ✓ Compiled in 146ms
+[44:52:44.047] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[44:52:44.072] Browser ERROR   uncaughtError: ReferenceError: pathna is not defined
+[44:52:44.072] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://localhost:3000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707052104}
+[44:52:45.381] Server  LOG      ✓ Compiled in 53ms
+[44:52:46.479] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
 
 - A server/client branch `if (typeof window !== 'undefined')`.
 - Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
@@ -26,7 +254,7 @@ It can also happen if the client has a browser extension installed which messes 
         <ReplaySsrOnlyErrors>
         <DevRootHTTPAccessFallbackBoundary>
           <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
-            <HTTPAccessFallbackErrorBoundary pathname="/learn" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+            <HTTPAccessFallbackErrorBoundary pathname="/admin" notFound={<NotAllowedRootHTTPFallbackError>} ...>
               <RedirectBoundary>
                 <RedirectErrorBoundary router={{...}}>
                   <Head>
@@ -42,56 +270,329 @@ It can also happen if the client has a browser extension installed which messes 
                           <body
                             className="font-sans antialiased"
 -                           cz-shortcut-listen="true"
+-                           data-new-gr-c-s-check-loaded="14.1264.0"
+-                           data-gr-ext-installed=""
                           >
                   ...
 
-[00:02:27.009] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:02:27.009] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/learn","route":"/learn"}
-[00:02:27.009] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/learn color: rgb(120, 120, 120) color: inherit {"dp":"/learn","o":"http://localhost:3000/learn","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763303944303}
-[00:03:15.473] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763303992753}
-[00:04:03.936] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+[44:52:46.479] Browser LOG     /admin
+[44:52:46.479] Browser LOG     [2;38;2;124;124;124m%s[0m /admin
+[44:52:46.479] Browser LOG     /admin
+[44:52:46.479] Browser LOG     [2;38;2;124;124;124m%s[0m /admin
+[44:52:46.479] Browser LOG     /admin
+[44:52:46.479] Browser LOG     [2;38;2;124;124;124m%s[0m /admin
+[44:52:46.479] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[44:52:46.479] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin","route":"/admin"}
+[44:52:46.479] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://localhost:3000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707055609}
+[44:52:47.173] Server  LOG      ✓ Compiled in 122ms
+[44:52:47.464] Browser LOG     /admin
+[44:52:47.464] Browser LOG     [2;38;2;124;124;124m%s[0m /admin
+[44:52:47.464] Browser LOG     /admin
+[44:52:47.464] Browser LOG     [2;38;2;124;124;124m%s[0m /admin
+[44:52:47.464] Browser LOG     /admin
+[44:52:47.464] Browser LOG     [2;38;2;124;124;124m%s[0m /admin
+[44:52:50.421] Server  LOG      ✓ Compiled in 94ms
+[44:52:51.462] Browser LOG     /admin
+[44:52:51.463] Browser LOG     [2;38;2;124;124;124m%s[0m /admin
+[44:52:51.463] Browser LOG     /admin
+[44:52:51.463] Browser LOG     [2;38;2;124;124;124m%s[0m /admin
+[44:52:51.463] Browser LOG     /admin
+[44:52:51.463] Browser LOG     [2;38;2;124;124;124m%s[0m /admin
+[44:52:59.777] Browser LOG     /admin/users
+[44:52:59.777] Browser LOG     [2;38;2;124;124;124m%s[0m /admin/users
+[44:52:59.777] Browser LOG     /admin/users
+[44:52:59.777] Browser LOG     [2;38;2;124;124;124m%s[0m /admin/users
+[44:52:59.777] Browser LOG     /admin/users
+[44:52:59.777] Browser LOG     [2;38;2;124;124;124m%s[0m /admin/users
+[44:52:59.777] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707069542}
+[44:53:17.455] Server  LOG      ✓ Compiled in 96ms
+[44:53:17.531] Browser LOG     /admin
+[44:53:17.531] Browser LOG     /admin/users
+[44:53:17.531] Browser LOG     [2;38;2;124;124;124m%s[0m /admin
+[44:53:17.531] Browser LOG     [2;38;2;124;124;124m%s[0m /admin/users
+[44:53:17.531] Browser LOG     /admin/users
+[44:53:17.531] Browser LOG     /admin/users
+[44:53:17.531] Browser LOG     [2;38;2;124;124;124m%s[0m /admin/users
+[44:53:17.531] Browser LOG     [2;38;2;124;124;124m%s[0m /admin/users
+[44:53:17.531] Browser LOG     /admin/settings
+[44:53:17.531] Browser LOG     /admin/users
+[44:53:17.531] Browser LOG     [2;38;2;124;124;124m%s[0m /admin/settings
+[44:53:17.531] Browser LOG     [2;38;2;124;124;124m%s[0m /admin/users
+[44:53:29.889] Browser LOG     /admin
+[44:53:29.889] Browser LOG     /admin/settings
+[44:53:29.889] Browser LOG     [2;38;2;124;124;124m%s[0m /admin
+[44:53:29.889] Browser LOG     [2;38;2;124;124;124m%s[0m /admin/settings
+[44:53:29.889] Browser LOG     /admin/users
+[44:53:29.889] Browser LOG     /admin/settings
+[44:53:29.889] Browser LOG     [2;38;2;124;124;124m%s[0m /admin/users
+[44:53:29.889] Browser LOG     [2;38;2;124;124;124m%s[0m /admin/settings
+[44:53:29.889] Browser LOG     /admin/settings
+[44:53:29.889] Browser LOG     /admin/settings
+[44:53:29.889] Browser LOG     [2;38;2;124;124;124m%s[0m /admin/settings
+[44:53:29.889] Browser LOG     [2;38;2;124;124;124m%s[0m /admin/settings
+[44:53:29.889] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/settings color: rgb(120, 120, 120) color: inherit {"dp":"/admin/settings","o":"http://localhost:3000/admin/settings","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707099646}
+[44:54:26.450] Server  LOG      ✓ Compiled in 83ms
+[44:54:37.467] Server  LOG      ✓ Compiled in 124ms
+[44:54:43.145] Server  LOG      ✓ Compiled in 117ms
+[44:54:43.468] Browser ERROR   uncaughtError: ReferenceError: pth is not defined
+[44:54:47.735] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[44:54:47.761] Server  LOG      ✓ Compiled in 83ms
+[44:54:48.025] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[44:54:49.467] Browser ERROR   uncaughtError: ReferenceError: pathname is not defined
+[44:54:53.758] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[44:54:53.945] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[44:54:53.957] Server  LOG      ✓ Compiled in 104ms
+[44:54:56.468] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[44:54:56.468] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/settings","route":"/admin/settings"}
+[44:54:56.468] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/settings color: rgb(120, 120, 120) color: inherit {"dp":"/admin/settings","o":"http://localhost:3000/admin/settings","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707185262}
+[44:55:08.886] Server  LOG      ✓ Compiled in 82ms
+[44:55:10.793] Server  LOG      ✓ Compiled in 95ms
+[44:55:11.468] Browser ERROR   ./components/CustomLink.jsx:14:7
+Parsing ecmascript source code failed
+  12 |         href={path}
+  13 |         className=
+> 14 |       >
+     |       ^
+  15 |         {children}
+  16 |       </Link>
+  17 |     </div>
 
-- A server/client branch `if (typeof window !== 'undefined')`.
-- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
-- Date formatting in a user's locale which doesn't match the server.
-- External changing data without sending a snapshot of it along with the HTML.
-- Invalid HTML tag nesting.
+Expression expected
 
-It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+Import traces:
+  Client Component Browser:
+    ./components/CustomLink.jsx [Client Component Browser]
+    ./app/admin/layout.tsx [Client Component Browser]
+    ./app/admin/layout.tsx [Server Component]
 
-%s%s https://react.dev/link/hydration-mismatch 
+  Client Component SSR:
+    ./components/CustomLink.jsx [Client Component SSR]
+    ./app/admin/layout.tsx [Client Component SSR]
+    ./app/admin/layout.tsx [Server Component]
+[44:55:11.469] Browser ERROR   ./components/CustomLink.jsx:16:8
+Parsing ecmascript source code failed
+  14 |       >
+  15 |         {children}
+> 16 |       </Link>
+     |        ^^^^^^
+  17 |     </div>
+  18 |   );
+  19 | };
 
-  ...
-    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
-      <AppDevOverlayErrorBoundary globalError={[...]}>
-        <ReplaySsrOnlyErrors>
-        <DevRootHTTPAccessFallbackBoundary>
-          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
-            <HTTPAccessFallbackErrorBoundary pathname="/pricing" notFound={<NotAllowedRootHTTPFallbackError>} ...>
-              <RedirectBoundary>
-                <RedirectErrorBoundary router={{...}}>
-                  <Head>
-                  <__next_root_layout_boundary__>
-                    <SegmentViewNode type="layout" pagePath="layout.tsx">
-                      <SegmentTrieNode>
-                      <link>
-                      <script>
-                      <script>
-                      <script>
-                      <RootLayout>
-                        <html lang="en" suppressHydrationWarning={true}>
-                          <body
-                            className="font-sans antialiased"
--                           cz-shortcut-listen="true"
-                          >
-                  ...
+Unterminated regexp literal
 
-[00:04:04.085] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:04:04.085] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/pricing","route":"/pricing"}
-[00:04:04.085] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/pricing color: rgb(120, 120, 120) color: inherit {"dp":"/pricing","o":"http://localhost:3000/pricing","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763304041379}
-[00:04:15.109] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/docs color: rgb(120, 120, 120) color: inherit {"dp":"/docs","o":"http://localhost:3000/docs","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763304052398}
-[00:04:55.100] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/learn color: rgb(120, 120, 120) color: inherit {"dp":"/learn","o":"http://localhost:3000/learn","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763304092369}
-[00:04:56.092] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763304093372}
-[00:06:56.456] Server  LOG      ✓ Compiled in 110ms
-[00:07:04.691] Server  LOG      ✓ Compiled in 135ms
-[00:07:28.891] Server  LOG      ✓ Compiled in 136ms
+Import traces:
+  Client Component Browser:
+    ./components/CustomLink.jsx [Client Component Browser]
+    ./app/admin/layout.tsx [Client Component Browser]
+    ./app/admin/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CustomLink.jsx [Client Component SSR]
+    ./app/admin/layout.tsx [Client Component SSR]
+    ./app/admin/layout.tsx [Server Component]
+[44:55:14.521] Server  LOG      ✓ Compiled in 222ms
+[44:55:15.469] Browser ERROR   ./components/CustomLink.jsx:14:7
+Parsing ecmascript source code failed
+  12 |         href={path}
+  13 |         className={`px-4 py-3 text-sm font-medium hover:text-primary transition-colors ${
+> 14 |       >
+     |       ^
+  15 |         {children}
+  16 |       </Link>
+  17 |     </div>
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/CustomLink.jsx [Client Component Browser]
+    ./app/admin/layout.tsx [Client Component Browser]
+    ./app/admin/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CustomLink.jsx [Client Component SSR]
+    ./app/admin/layout.tsx [Client Component SSR]
+    ./app/admin/layout.tsx [Server Component]
+[44:55:15.469] Browser ERROR   ./components/CustomLink.jsx:16:8
+Parsing ecmascript source code failed
+  14 |       >
+  15 |         {children}
+> 16 |       </Link>
+     |        ^^^^^^
+  17 |     </div>
+  18 |   );
+  19 | };
+
+Unterminated regexp literal
+
+Import traces:
+  Client Component Browser:
+    ./components/CustomLink.jsx [Client Component Browser]
+    ./app/admin/layout.tsx [Client Component Browser]
+    ./app/admin/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CustomLink.jsx [Client Component SSR]
+    ./app/admin/layout.tsx [Client Component SSR]
+    ./app/admin/layout.tsx [Server Component]
+[44:55:19.011] Server  LOG      ✓ Compiled in 84ms
+[44:55:21.983] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707211747}
+[44:55:24.630] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://localhost:3000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707214401}
+[44:55:26.286] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707216055}
+[44:55:36.661] Server  LOG      ✓ Compiled in 90ms
+[44:55:42.343] Server  LOG      ✓ Compiled in 77ms
+[44:55:45.100] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/settings color: rgb(120, 120, 120) color: inherit {"dp":"/admin/settings","o":"http://localhost:3000/admin/settings","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707234863}
+[44:55:47.328] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://localhost:3000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707237092}
+[44:55:56.862] Server  LOG      ✓ Compiled in 114ms
+[44:56:00.600] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707250367}
+[44:56:01.732] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/settings color: rgb(120, 120, 120) color: inherit {"dp":"/admin/settings","o":"http://localhost:3000/admin/settings","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707251496}
+[44:56:02.800] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://localhost:3000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707252569}
+[44:56:03.509] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707253277}
+[44:56:04.061] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/settings color: rgb(120, 120, 120) color: inherit {"dp":"/admin/settings","o":"http://localhost:3000/admin/settings","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707253830}
+[44:56:05.254] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707255022}
+[44:56:05.646] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://localhost:3000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763707255415}
+[50:13:18.487] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[50:13:19.617] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[50:13:19.618] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin","route":"/admin"}
+[50:13:19.618] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://localhost:3000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763726289387}
+[50:13:22.009] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763726291779}
+[50:13:22.877] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/settings color: rgb(120, 120, 120) color: inherit {"dp":"/admin/settings","o":"http://localhost:3000/admin/settings","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763726292643}
+[51:17:07.682] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[51:17:07.682] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[51:17:07.682] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730117424}
+[51:17:10.184] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/docs color: rgb(120, 120, 120) color: inherit {"dp":"/docs","o":"http://localhost:3000/docs","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730119946}
+[51:17:11.454] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730121222}
+[51:17:12.282] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/learn color: rgb(120, 120, 120) color: inherit {"dp":"/learn","o":"http://localhost:3000/learn","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730122029}
+[51:17:20.191] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[51:17:20.191] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[51:17:20.191] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730129964}
+[51:17:21.068] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/docs color: rgb(120, 120, 120) color: inherit {"dp":"/docs","o":"http://localhost:3000/docs","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730130823}
+[51:17:28.294] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730138066}
+[51:17:32.501] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/users color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/users","o":"http://localhost:3000/dashboard/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730142261}
+[51:17:32.953] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/state-demo color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/state-demo","o":"http://localhost:3000/dashboard/state-demo","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730142724}
+[51:17:34.845] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730144617}
+[51:17:37.110] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/state-demo color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/state-demo","o":"http://localhost:3000/dashboard/state-demo","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730146877}
+[51:17:38.475] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://localhost:3000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730148234}
+[51:17:40.317] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730150083}
+[51:17:41.770] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/settings color: rgb(120, 120, 120) color: inherit {"dp":"/admin/settings","o":"http://localhost:3000/admin/settings","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730151541}
+[51:17:43.357] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730153129}
+[51:18:04.518] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://localhost:3000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730174289}
+[51:18:23.685] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730193454}
+[51:20:07.457] Server  LOG      ✓ Compiled in 80ms
+[51:21:04.231] Browser ERROR   ./app/admin/users/page.tsx:12:7
+Parsing ecmascript source code failed
+  10 |         </div>
+  11 |         <Button
+> 12 |       </div>
+     |       ^
+  13 |
+  14 |       <div className="overflow-x-auto">
+  15 |         <table className="w-full text-sm">
+
+Expression expected
+[51:21:04.231] Browser ERROR   ./app/admin/users/page.tsx:12:8
+Parsing ecmascript source code failed
+  10 |         </div>
+  11 |         <Button
+> 12 |       </div>
+     |        ^^^^^
+  13 |
+  14 |       <div className="overflow-x-auto">
+  15 |         <table className="w-full text-sm">
+
+Unterminated regexp literal
+[51:21:10.291] Browser ERROR   ./app/admin/users/page.tsx:14:7
+Parsing ecmascript source code failed
+  12 |         </div>
+  13 |         <Button
+> 14 |       </div>
+     |       ^
+  15 |
+  16 |       <div className="overflow-x-auto">
+  17 |         <table className="w-full text-sm">
+
+Expression expected
+[51:21:10.291] Browser ERROR   ./app/admin/users/page.tsx:14:8
+Parsing ecmascript source code failed
+  12 |         </div>
+  13 |         <Button
+> 14 |       </div>
+     |        ^^^^^
+  15 |
+  16 |       <div className="overflow-x-auto">
+  17 |         <table className="w-full text-sm">
+
+Unterminated regexp literal
+[51:21:11.954] Server  LOG      ✓ Compiled in 165ms
+[51:21:44.800] Server  LOG      ✓ Compiled in 103ms
+[51:21:46.007] Server  LOG      ✓ Compiled in 82ms
+[51:21:53.968] Server  LOG      ✓ Compiled in 74ms
+[51:22:51.486] Server  LOG      ✓ Compiled in 74ms
+[51:22:57.547] Server  LOG      ✓ Compiled in 68ms
+[51:23:50.106] Server  LOG      ✓ Compiled in 94ms
+[51:23:54.977] Server  LOG      ✓ Compiled in 116ms
+[51:23:55.466] Browser ERROR   ./components/Button.tsx:14:1
+Parsing ecmascript source code failed
+  12 | };
+  13 |
+> 14 | export default Button;
+     | ^^^^^^
+  15 |
+
+'import', and 'export' cannot be used outside of module code
+
+Import trace:
+  Server Component:
+    ./components/Button.tsx
+    ./app/admin/users/page.tsx
+[51:24:00.414] Server  LOG      ✓ Compiled in 96ms
+[51:24:03.848] Server  LOG      ✓ Compiled in 100ms
+[51:24:11.728] Server  LOG      ✓ Compiled in 76ms
+[51:24:12.968] Server  LOG      ✓ Compiled in 93ms
+[51:24:14.314] Server  LOG      ✓ Compiled in 104ms
+[51:24:20.076] Server  LOG      ✓ Compiled in 107ms
+[51:24:20.475] Browser ERROR   uncaughtError: ReferenceError: useR is not defined
+[51:24:21.242] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[51:24:21.274] Server  LOG      ✓ Compiled in 91ms
+[51:24:21.721] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[51:24:21.741] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730551131}
+[51:24:23.246] Server  LOG      ✓ Compiled in 98ms
+[51:24:23.495] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[51:24:23.495] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/users","route":"/admin/users"}
+[51:24:23.495] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730552706}
+[51:24:23.495] Browser ERROR   uncaughtError: ReferenceError: useR is not defined
+[51:24:25.041] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[51:24:25.368] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[51:24:25.394] Server  LOG      ✓ Compiled in 110ms
+[51:24:26.469] Browser ERROR   uncaughtError: ReferenceError: useRouter is not defined
+[51:24:27.022] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[51:24:27.304] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[51:24:27.319] Server  LOG      ✓ Compiled in 128ms
+[51:24:28.475] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[51:24:28.475] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/users","route":"/admin/users"}
+[51:24:28.475] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730557609}
+[51:24:32.168] Server  LOG      ✓ Compiled in 82ms
+[51:24:40.126] Server  LOG      ✓ Compiled in 91ms
+[51:24:40.464] Browser ERROR   ./components/Button.tsx:17:26
+Parsing ecmascript source code failed
+  15 |   return (
+  16 |     <div>
+> 17 |       <button onClick={} className={className}>{text}</button>
+     |                          ^^^^^^^^^
+  18 |     </div>
+  19 |   );
+  20 | };
+
+Expected '</', got 'className'
+
+Import trace:
+  Server Component:
+    ./components/Button.tsx
+    ./app/admin/users/page.tsx
+[51:24:46.826] Server  LOG      ✓ Compiled in 109ms
+[51:24:50.011] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730579768}
+[51:24:52.404] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730582161}
+[51:24:53.707] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730583479}
+[51:24:56.975] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730586739}
+[51:25:29.409] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763730619176}

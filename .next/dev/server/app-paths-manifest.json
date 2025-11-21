@@ -1,7 +1,20 @@
 {
+  "/(marketing)/[...slug]/page": "app/(marketing)/[...slug]/page.js",
+  "/(marketing)/features/page": "app/(marketing)/features/page.js",
   "/(marketing)/pricing/page": "app/(marketing)/pricing/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/settings/page": "app/admin/settings/page.js",
+  "/admin/users/page": "app/admin/users/page.js",
+  "/api-explorer/comments/page": "app/api-explorer/comments/page.js",
+  "/api-explorer/page": "app/api-explorer/page.js",
+  "/api-explorer/posts/page": "app/api-explorer/posts/page.js",
+  "/api-explorer/quickstart/page": "app/api-explorer/quickstart/page.js",
+  "/api-explorer/users/page": "app/api-explorer/users/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/posts/page": "app/dashboard/posts/page.js",
+  "/dashboard/state-demo/page": "app/dashboard/state-demo/page.js",
+  "/dashboard/users/page": "app/dashboard/users/page.js",
   "/docs/page": "app/docs/page.js",
-  "/learn/intermediate/page": "app/learn/intermediate/page.js",
   "/learn/page": "app/learn/page.js",
   "/page": "app/page.js"
 }
